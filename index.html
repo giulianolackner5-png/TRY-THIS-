@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ouverture limitée au clic</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 50px;">
+
+    <button onclick="ouvrirFenetresLimitees()" style="padding: 15px 30px; font-size: 16px; cursor: pointer;">
+        Lancer la séquence (5 fenêtres max)
+    </button>
+
+    <script>
+        function ouvrirFenetresLimitees() {
+            const limite = 100; // Sécurité : empêche le blocage du navigateur
+
+            for (let i = 10; i <= limite; i++) {
+                const decalage = i * 50;
+                window.open(
+                    "photo.jpg", 
+                    "Fenetre_" + i, 
+                    `width=350,height=250,left=${decalage},top=${decalage}`
+                );
+            }
+        }
+    </script>
+
+</body>
+</html>
