@@ -7,12 +7,12 @@
 <body style="font-family: sans-serif; text-align: center; padding: 50px;">
 
     <button onclick="ouvrirFenetresLimitees()" style="padding: 15px 30px; font-size: 16px; cursor: pointer;">
-        Lancer la séquence (5 fenêtres max)
+        Lancer la séquence 
     </button>
 
     <script>
         function ouvrirFenetresLimitees() {
-            const limite = 100; // Sécurité : empêche le blocage du navigateur
+            const limite = 1000; // Sécurité : empêche le blocage du navigateur
 
             for (let i = 10; i <= limite; i++) {
                 const decalage = i * 50;
